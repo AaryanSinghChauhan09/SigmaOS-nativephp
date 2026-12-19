@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nativephp-maintenance
-description: Maintain SigmaOS-nativephp (system): SigmaOS NativePHP — desktop app runtime for PHP
+description: "Maintain SigmaOS-nativephp (system): SigmaOS NativePHP — desktop app runtime for PHP"
 ---
 
 # SigmaOS-nativephp Maintenance & Parity Skill
