@@ -4,7 +4,7 @@ SigmaOS NativePHP — desktop app runtime for PHP
 
 ## Overview
 
-`SigmaOS-nativephp` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-nativephp` — SigmaOS NativePHP — desktop app runtime for PHP. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
