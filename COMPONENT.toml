@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-nativephp"
 version = "0.1.0"
-category = "gui-platform"
+category = "Languages"
 description = "SigmaOS NativePHP — desktop app runtime for PHP"
 language = "rust"
 license = "GPL-3.0-or-later"
